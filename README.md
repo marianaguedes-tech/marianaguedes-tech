@@ -1,4 +1,4 @@
-# 👋 Olá, me chamo Mariana Guedes!
+# 👋 Olá, eu sou a Mariana Guedes!
 ## Bem vindo ao meu perfil GitHub.
 
 👩🏻‍💻 Arquiteta e Urbanista em transição para a área de Tecnologia.
