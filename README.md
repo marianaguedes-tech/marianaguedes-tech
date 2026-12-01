@@ -11,8 +11,6 @@ habilidades em lógica de programação e desenvolvimento web.
 
 ### 🚀 Tecnologias em estudo
 
-- HTML5
-- CSS3
 - JavaScript
 - Git e GitHub
 
