@@ -11,8 +11,9 @@ habilidades em lógica de programação e desenvolvimento web.
 
 ### 🚀 Tecnologias em estudo
 
-- JavaScript
-- Git e GitHub
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" width="40" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" width="40" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" width="40" height="40" />
+
+
 
 ### 📚 Atualmente aprendendo
 
