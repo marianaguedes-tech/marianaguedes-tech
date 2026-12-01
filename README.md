@@ -24,16 +24,13 @@ habilidades em lógica de programação e desenvolvimento web.
 
 ### 📊 Estatísticas do GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=marianaguedes-tech&show_icons=true&hide_border=true&bg_color=161B22&title_color=C9D1D9&text_color=8B949E&icon_color=8295AA&include_all_commits=true&hide_rank=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=marianaguedes-tech&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=8295AA&hide_rank=true&include_all_commits=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marianaguedes-tech&layout=compact&hide_border=true&bg_color=161B22&title_color=C9D1D9&text_color=8B949E)
-
-
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=marianaguedes-tech&layout=compact&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E)
 
 ### 🌐 Conecte-se comigo
 
 <did>
-<a href="https://instagram.com/mariana.gguedes_/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
 <a href = "mailto:mariana.guedes.dev@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 <a href="https://www.linkedin.com/in/mariana-guedes-/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
 </div>
