@@ -1,38 +1,37 @@
-# 👋 Olá, eu sou a Mariana Guedes!
-## Bem vindo ao meu perfil GitHub.
 
-👩🏻‍💻 Arquiteta e Urbanista em transição para a área de Tecnologia.
+# Olá! Eu sou a Mariana Guedes 👋
 
-Atualmente, estudante de programação na Alura, desenvolvendo conhecimentos em lógica de programação, desenvolvimento web e novas tecnologias.
+### Desenvolvedora em formação
 
-Apaixonada por criatividade, inovação e resolução de problemas. Busco unir minha experiência em arquitetura e visualização arquitetônica (Archviz) à programação para criar soluções digitais.
+Sou Arquiteta e Urbanista em transição para a área de Desenvolvimento de Software.
 
-🚀 Em constante aprendizado e evolução.
+Atualmente, estou estudando programação pela Alura,
+desenvolvendo projetos práticos e aprimorando minhas
+habilidades em lógica de programação e desenvolvimento web.
 
-## 🖥️ Estou aprendendo
+### 🚀 Tecnologias em estudo
 
-<img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" width="40" height="40" />
+- HTML5
+- CSS3
+- JavaScript
+- Git e GitHub
 
-## Contatos:
+### 📚 Atualmente aprendendo
+
+- Lógica de programação
+- Manipulação do DOM
+- Estruturas de repetição
+- Funções e arrays
+- Desenvolvimento web
+
+### 💻 Projetos
+
+
+
+### 🌐 Conecte-se comigo
 
 <did>
 <a href="https://instagram.com/mariana.gguedes_/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
 <a href = "mailto:mariana.guedes.dev@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 <a href="https://www.linkedin.com/in/mariana-guedes-/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
 </div>
-
-
-<!--
-**marianaguedes-tech/marianaguedes-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
