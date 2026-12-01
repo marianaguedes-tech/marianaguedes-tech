@@ -22,12 +22,13 @@ habilidades em lógica de programação e desenvolvimento web.
 - Funções e arrays
 - Desenvolvimento web
 
-### 📊 GitHub Stats
+### 📊 Estatísticas do GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=marianaguedes-tech&show_icons=true&theme=transparent&hide_rank=true&include_all_commits=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=marianaguedes-tech&show_icons=true&theme=graywhite&include_all_commits=true&hide_rank=true&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marianaguedes-tech&layout=compact&theme=transparent)
+### 💻 Linguagens mais utilizadas
 
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=marianaguedes-tech&layout=compact&theme=graywhite&hide_border=true)
 
 
 ### 🌐 Conecte-se comigo
